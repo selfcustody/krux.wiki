@@ -1,4 +1,4 @@
-## Process for new releases:
+## Process for new releases
 
 New releases should have a corresponding Milestone with a list of Issues specifying the desired features (or fixes) to be added in order for that release to be deemed ready.
 
@@ -38,7 +38,7 @@ Publish the release!
 
 Finally, go back to the repo and merge `main`​ into `develop` and resolve any conflicts.
 
-## Process for hotfixes:
+## Process for hotfixes
 
 If you have to make a hotfix to an existing release due to a security issue or a showstopper bug, make a hotfix branch branched from `main`​, add your fix, update the `CHANGELOG`, and increment the version in `pyproject.toml` and `metadata.py`.
 
