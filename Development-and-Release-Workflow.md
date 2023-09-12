@@ -40,6 +40,6 @@ Finally, go back to the repo and merge `main`​ into `develop` and resolve any 
 
 ## Process for hotfixes
 
-If you have to make a hotfix to an existing release due to a security issue or a showstopper bug, make a hotfix branch branched from `main`​, add your fix, update the `CHANGELOG`, and increment the version in `pyproject.toml` and `metadata.py`.
+If you have to make a hotfix to an existing release due to a security issue or a showstopper bug, make a hotfix branch branched from `main`​, add your fix, update the `CHANGELOG`, and increment the version in `pyproject.toml` and `metadata.py`. The new version should simply increment the final number in the version string, for example going from `XX.YY.0` to `XX.YY.1`.
 
 Once all CI tests pass, merge it into `main`. After merging, start from [Publishing](https://github.com/selfcustody/krux/wiki/Development-and-Release-Workflow#publishing) and follow to the end.
